@@ -1,0 +1,281 @@
+/* ===== General ===== */
+body, html {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: #111827; /* Dark background */
+  color: white;
+  font-size: 18px;
+  height: 100%;
+}
+
+/* ===== App Layout ===== */
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  width: 250px;
+  background: #1f2937;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* Full height */
+  position: fixed;
+}
+
+.sidebar h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  flex: 1;
+}
+
+.sidebar li {
+  padding: 16px;
+  font-size: 18px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.sidebar li:hover {
+  background: #374151;
+}
+
+/* ===== Main Content ===== */
+.main-content {
+  margin-left: 250px; /* Width of sidebar */
+  width: calc(100% - 250px);
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ===== Header ===== */
+.header {
+  background: #1f2937; /* Dark header */
+  padding: 40px 20px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.header h1 {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 0;
+  color: white;
+}
+
+.download-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.download-buttons button {
+  padding: 16px 36px;
+  font-size: 20px;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  transition: background 0.3s;
+}
+
+.download-buttons button:hover {
+  background: #1d4ed8;
+}
+
+/* ===== Content Area ===== */
+.content-area {
+  flex: 1;
+  overflow-y: auto;
+  padding: 30px;
+  width: 100%;
+}
+
+/* ===== Dashboard Top ===== */
+.dashboard-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.search-input {
+  padding: 16px;
+  width: 350px;
+  border-radius: 5px;
+  border: 1px solid #374151;
+  font-size: 20px;
+  background: #1f2937;
+  color: white;
+}
+
+.search-input::placeholder {
+  color: #9ca3af;
+}
+
+/* ===== Add Button ===== */
+.add-btn {
+  padding: 16px 36px;
+  font-size: 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #1d4ed8;
+}
+
+/* ===== Record Table ===== */
+.record-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #1f2937;
+  border-radius: 10px;
+  overflow: hidden;
+  font-size: 18px;
+  color: white;
+}
+
+.record-table th, .record-table td {
+  padding: 20px;
+  text-align: left;
+  border-bottom: 1px solid #374151;
+}
+
+.record-table th {
+  background: #111827;
+}
+
+.edit-btn, .delete-btn {
+  padding: 12px 24px;
+  font-size: 18px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.edit-btn { background: #facc15; color: black; }
+.delete-btn { background: #ef4444; color: white; }
+
+/* ===== Profit / Loss Meter ===== */
+.profit-loss-meter {
+  width: 100%;
+  max-width: 700px;
+  height: 40px;
+  background: #374151;
+  border-radius: 10px;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+.profit-loss-meter .profit {
+  background: #10b981;
+  height: 100%;
+}
+
+.profit-loss-meter .loss {
+  background: #ef4444;
+  height: 100%;
+}
+
+/* ===== Modal ===== */
+.modal {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #1f2937;
+  padding: 50px;
+  border-radius: 15px;
+  width: 600px;
+  max-width: 95%;
+  overflow-y: auto;
+  color: white;
+}
+
+.modal-content h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 20px;
+  font-size: 20px;
+  border-radius: 5px;
+  border: 1px solid #374151;
+  background: #111827;
+  color: white;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.form-actions button {
+  padding: 16px 36px;
+  font-size: 20px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.form-actions button[type="submit"] {
+  background: #2563eb;
+  color: white;
+}
+
+.form-actions button[type="button"] {
+  background: #ef4444;
+  color: white;
+}
+
+/* ===== Mobile Responsiveness ===== */
+@media (max-width: 768px) {
+  .app-container { flex-direction: column; }
+  .sidebar { width: 100%; height: auto; position: relative; }
+  .main-content { margin-left: 0; width: 100%; }
+  .header h1 { font-size: 32px; }
+  .download-buttons button, .add-btn {
+    width: 100%; font-size: 18px; padding: 14px;
+  }
+  .record-table th, .record-table td { font-size: 16px; padding: 12px; }
+  .search-input { font-size: 16px; padding: 12px; }
+  .modal-content { width: 90%; padding: 20px; }
+  .modal-content input { font-size: 16px; padding: 10px; }
+  .form-actions button { font-size: 16px; padding: 10px 15px; }
+}
